@@ -1,0 +1,92 @@
+📊 Surat Real Estate – Market Intelligence Dashboard
+
+A compact market intelligence system analyzing 4000 properties across localities in Surat, Gujarat. 
+Built for investors, developers, analysts, and agencies to make data-driven decisions.
+
+🚀 Project Overview
+
+This project provides a unified view of Surat’s real estate market using SQL + Excel dashboards, covering locality pricing,
+BHK trends, market segmentation, property mix, and price deviation reliability.
+
+📈 Key Features
+
+Locality Price Analysis 
+
+BHK Configuration Trends
+
+Price Segment Distribution (Budget → Luxury)
+
+Locality Premium Calculator
+
+New vs Resale Market Maturity
+
+Commercial vs Residential Mix
+
+Size-Based Price Efficiency
+
+Price Reliability & Deviation Detection
+
+🔍 Major Insights
+
+Mid-segment (₹50L–1Cr) → Largest share (33.8%)
+
+66% of market ≤ ₹1 Cr (mass-market dominated)
+
+3 BHK = Best value (25% cheaper per sqft vs 1 BHK)
+
+Premium Zones: Bardoli, Ghod Dod Road, Adajan
+
+Best Value Zones: Amroli, Kamrej, Kailash Gar
+
+
+📊 Core Dashboards
+
+Locality Comparison (count + avg price/sqft)
+
+BHK Price Trends
+
+Locality Premium Waterfall
+
+New vs Resale Mix
+
+Price Segment Pie
+
+Commercial vs Residential Donut
+
+📊 Sample Insights
+
+Top Premium Areas: Bardoli, Ghod Dod Road, Adajan
+Best Value BHK: 3 BHK → 25% cheaper vs 1 BHK
+
+🛠️ Tech Stack
+
+Database: PostgreSQL
+
+Analysis: SQL (14 analytical queries)
+
+Visualization: Excel (Pivot tables + charts)
+
+Data: Cleaning, segmentation, anomaly detection
+
+Investment Opportunities Value localities: Amroli, Kamrej, Kailash Gar (3-4x cheaper than premium) 
+Emerging markets: Areas with 70%+ new properties Stable pricing: Localities with low deviation percentages
+
+🎯 Use Cases
+
+Investors: High-ROI locality selection
+
+Developers: Demand & pricing strategy
+
+Analysts: Market trend evaluation
+
+Agencies: Data-backed client guidance
+
+📌 Future Enhancements
+
+Time-series price trends
+
+Predictive modeling
+
+Power BI interactive dashboard
+
+Geo-mapping
